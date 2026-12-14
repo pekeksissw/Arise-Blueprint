@@ -1,0 +1,177 @@
+[
+  {
+    "id": "templates",
+    "title": "GROK BOT TEMPLATES AND WORKFLOW PACKS",
+    "label": "Template",
+    "revenue": 78,
+    "involvement": 22,
+    "scalability": 88,
+    "details": [
+      {
+        "id": "d1",
+        "subtitle": "Revenue Analysis",
+        "description": "Priority product. Digital downloads of pre-built Grok Bot routines and workflow packs.\n\nMarket comps (2026): AI workflow templates on Gumroad/Lemon Squeezy often priced $29–$199. Documented sellers report $200–$800 in early months scaling to $1k–$5k+ with a library of 5–15 SKUs. Niche packs (content relocation, audience analysis, Instagram scripting) outperform generic ones.\n\nPlatform fees ~5–10%. Buyers run on their own tokens — zero ongoing compute cost to you after delivery."
+      },
+      {
+        "id": "d2",
+        "subtitle": "Scalability",
+        "description": "Highest leverage under <4 h/day constraint. Front-load design and testing (1–2 weeks), then near-zero marginal cost. Each new pack reuses the same pipeline. Can expand into bundles, updates, or premium support tiers later without proportional time increase."
+      },
+      {
+        "id": "d3",
+        "subtitle": "Operational Resilience",
+        "description": "Owned digital assets. Revenue continues if AI APIs pause (customers already have the files). Content library and product pages survive outages. Minimal ongoing human gate after launch (occasional updates and support)."
+      },
+      {
+        "id": "d4",
+        "subtitle": "Legal Implications",
+        "description": "Hong Kong sole proprietorship simple start. Register with IRD Form 1(a) within one month of commencing business (2026 fee HK$2,350/year). Profits tax 7.5% first HK$2M, then 15%. Report in Part 5 of personal BIR60. No GST/VAT. Keep records 7 years. Unlimited personal liability — separate business bank account recommended. This is general information, not advice."
+      },
+      {
+        "id": "d5",
+        "subtitle": "Recommended Next Steps",
+        "description": "1. Define first pack: content-relocation / audience-grokking agents with clear documentation.\n2. Aesthetic direction: 8-bit Undertale-style notes and dark-tone UI kits.\n3. Set up Gumroad or Lemon Squeezy.\n4. Create 1–2 flagship packs and a simple landing page.\n5. Soft launch to small communities (X, relevant Discords)."
+      },
+      {
+        "id": "d6",
+        "subtitle": "Reading Materials",
+        "description": "Gumroad creator guides, Lemon Squeezy docs, PlatinumGames NieR UI design notes (for aesthetic consistency), IRD business registration pages (gov.hk)."
+      }
+    ],
+    "subs": [
+      {
+        "id": "templates-marketing",
+        "title": "[Extension] MARKETING",
+        "label": "Social Media",
+        "revenue": 0,
+        "involvement": 35,
+        "scalability": 72,
+        "details": [
+          {
+            "id": "md1",
+            "subtitle": "Marketing Analysis",
+            "description": "Necessary next step after template creation. Pure digital products need distribution. X (Twitter), Discord communities, and Instagram reels/stories are low-cost channels to reach people already using Grok or AI workflows.\n\nUseful because the templates are niche (content relocation, audience analysis, Instagram scripting). Targeted posts and community shares outperform broad ads at early stage. Zero direct revenue from the accounts themselves — they exist to drive sales of the packs."
+          },
+          {
+            "id": "md2",
+            "subtitle": "Revenue Analysis",
+            "description": "Direct revenue: $0. This layer is a cost/effort center that supports the parent product.\n\nIndirect: each sale attributed to these channels increases the parent pack revenue. Early stage: focus on organic reach. Later: affiliate or referral tracking to measure contribution."
+          },
+          {
+            "id": "md3",
+            "subtitle": "Scalability",
+            "description": "High once systems exist. Bots can draft posts, thread ideas, and community replies. You review and post. Can be batched. Discord servers and Instagram can grow with minimal additional daily time after setup."
+          },
+          {
+            "id": "md4",
+            "subtitle": "Recommended Next Steps",
+            "description": "1. Create one X account focused on Grok workflow tips and template demos.\n2. Join or start a small Discord for buyers / AI side-hustle people.\n3. Post 3–5 short Instagram reels showing the packs in use (Undertale-style notes aesthetic).\n4. Add a simple link-in-bio or Gumroad link on all three.\n5. Track which channel brings the first sales."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "instagram-advice",
+    "title": "INSTAGRAM FINANCIAL TAX REAL ESTATE AND GAMING ADVICE REELS",
+    "label": "Social Media",
+    "revenue": 48,
+    "involvement": 58,
+    "scalability": 52,
+    "details": [
+      {
+        "id": "d1",
+        "subtitle": "Revenue Analysis",
+        "description": "Short-form reels monetized via affiliate links, digital products (guides/templates), and later sponsorships. Practical dark-tone content on finance, tax, real estate, and gaming.\n\nHong Kong’s slower AI adoption creates room to import and localize US/Japan trends. Early stage typically $100–$500/month; scales with consistent posting and product funnel."
+      },
+      {
+        "id": "d2",
+        "subtitle": "Scalability",
+        "description": "Moderate. Bots can draft scripts and research; you still record or voice. Batch production (5–10 reels/week) keeps involvement under 4 h average once systems exist. Content library compounds."
+      },
+      {
+        "id": "d3",
+        "subtitle": "Operational Resilience",
+        "description": "Owned video library and product funnels survive AI outages. Separate trend-research agents from publishing. Human final gate on anything that could create liability (financial claims)."
+      },
+      {
+        "id": "d4",
+        "subtitle": "Legal Implications",
+        "description": "Same sole proprietorship path as above. Avoid regulated financial advice — frame as educational/opinion. Clear disclaimers. Affiliate disclosures required. Tax treatment identical (profits tax on sourced profits)."
+      },
+      {
+        "id": "d5",
+        "subtitle": "Recommended Next Steps",
+        "description": "1. Pick one tight niche for first 30 days (e.g. HK tax basics or gaming hardware).\n2. Build script template with bots.\n3. Film 5 test reels in dark tone.\n4. Link to a simple digital product or affiliate offer."
+      }
+    ],
+    "subs": []
+  },
+  {
+    "id": "self-improvement",
+    "title": "SELF-IMPROVEMENT INSTAGRAM ACCOUNT",
+    "label": "Social Media",
+    "revenue": 28,
+    "involvement": 78,
+    "scalability": 38,
+    "details": [
+      {
+        "id": "d1",
+        "subtitle": "Revenue Analysis",
+        "description": "Lower priority. PC-building ASMR, dark tone, male audience, winter-arc / focus / self-growth content. Higher on-camera time. Monetization mainly brand deals or products later; slower ramp than pure digital products."
+      },
+      {
+        "id": "d2",
+        "subtitle": "Scalability",
+        "description": "Limited by personal appearance and filming. Harder to fully systematize under low daily hours."
+      },
+      {
+        "id": "d3",
+        "subtitle": "Operational Resilience",
+        "description": "Content can be reused and repurposed. Still depends on continued recording."
+      },
+      {
+        "id": "d4",
+        "subtitle": "Recommended Next Steps",
+        "description": "Note for later. Revisit after digital products are generating revenue. Can share Undertale-style aesthetic with the template line."
+      }
+    ],
+    "subs": []
+  },
+  {
+    "id": "hk-tourist",
+    "title": "HONG KONG TOURIST ROUTE RECOMMENDATIONS",
+    "label": "Social Media",
+    "revenue": 42,
+    "involvement": 62,
+    "scalability": 48,
+    "details": [
+      {
+        "id": "d1",
+        "subtitle": "Revenue Analysis",
+        "description": "Instagram reels with fluid map indicators, route overlays, and real photographs. Precise, non-touristy, data-backed (timings, costs). Affiliate (hotels, experiences) plus later downloadable guide products.\n\nLocal advantage in Hong Kong; can attract international viewers interested in efficient itineraries."
+      },
+      {
+        "id": "d2",
+        "subtitle": "Scalability",
+        "description": "Moderate. Bots research and script; you film locations. Route library grows. Map visuals can be systematized."
+      },
+      {
+        "id": "d3",
+        "subtitle": "Operational Resilience",
+        "description": "Owned photo and video library. Guides remain sellable if platforms change."
+      },
+      {
+        "id": "d4",
+        "subtitle": "Legal Implications",
+        "description": "Standard sole proprietorship. Accurate information reduces liability. Affiliate disclosures. Same tax framework."
+      },
+      {
+        "id": "d5",
+        "subtitle": "Recommended Next Steps",
+        "description": "1. Choose 3 high-value routes (day-trip, rainy-day, food).\n2. Film with phone + simple overlay style.\n3. Test map animation language that matches the blackboard aesthetic."
+      }
+    ],
+    "subs": []
+  }
+]
